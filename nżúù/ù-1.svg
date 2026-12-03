@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="175" viewBox="0 0 800 175">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="arr3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M 0 1 L 10 5 L 0 9 z" fill="#000"/>
+</marker>
+</defs>
+<rect x="20" y="25" width="120" height="48" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<text x="80" y="46" text-anchor="middle" font-size="13" font-family="Times New Roman, Times, serif">OS (trit 1)</text>
+<text x="80" y="63" text-anchor="middle" font-size="11" font-family="Times New Roman, Times, serif">signed request</text>
+
+<line x1="140" y1="49" x2="205" y2="49" stroke="#000" stroke-width="1" marker-end="url(#arr3)"/>
+<text x="172" y="41" text-anchor="middle" font-size="11" font-family="Times New Roman, Times, serif">TCALL</text>
+
+<rect x="205" y="25" width="175" height="48" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<text x="292" y="46" text-anchor="middle" font-size="13" font-family="Times New Roman, Times, serif">TRUÞ (trit 2)</text>
+<text x="292" y="63" text-anchor="middle" font-size="11" font-family="Times New Roman, Times, serif">verifies authority signature</text>
+
+<line x1="380" y1="49" x2="450" y2="49" stroke="#000" stroke-width="1" marker-end="url(#arr3)"/>
+<text x="415" y="41" text-anchor="middle" font-size="11" font-family="Times New Roman, Times, serif">priv = 2</text>
+
+<rect x="450" y="25" width="145" height="48" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<text x="522" y="46" text-anchor="middle" font-size="13" font-family="Times New Roman, Times, serif">Write Gate</text>
+<text x="522" y="63" text-anchor="middle" font-size="11" font-family="Times New Roman, Times, serif">checks bus trit = 2</text>
+
+<line x1="595" y1="49" x2="645" y2="49" stroke="#000" stroke-width="1" marker-end="url(#arr3)"/>
+
+<rect x="645" y="25" width="135" height="48" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<text x="712" y="46" text-anchor="middle" font-size="13" font-family="Times New Roman, Times, serif">Protected Regs</text>
+<text x="712" y="63" text-anchor="middle" font-size="11" font-family="Times New Roman, Times, serif">JDN, SEC, ARM_LEAP</text>
+
+<rect x="205" y="108" width="175" height="44" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<text x="292" y="135" text-anchor="middle" font-size="12" font-family="Times New Roman, Times, serif">Direct OS / USER write (trit 0 or 1)</text>
+<line x1="380" y1="130" x2="522" y2="130" stroke="#000" stroke-width="1"/>
+<line x1="522" y1="130" x2="522" y2="73" stroke="#000" stroke-width="1" marker-end="url(#arr3)"/>
+<line x1="522" y1="130" x2="645" y2="130" stroke="#000" stroke-width="1" stroke-dasharray="4,3" marker-end="url(#arr3)"/>
+<rect x="645" y="108" width="135" height="44" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<text x="712" y="135" text-anchor="middle" font-size="12" font-family="Times New Roman, Times, serif">Refused (Access Fault)</text>
+</svg>

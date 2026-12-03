@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="145" viewBox="0 0 800 145">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="20" y="28" width="76" height="56" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<text x="58" y="51" text-anchor="middle" font-size="13" font-family="Times New Roman, Times, serif">JDN</text>
+<text x="58" y="69" text-anchor="middle" font-size="11" font-family="Times New Roman, Times, serif">Slot 0</text>
+
+<rect x="96" y="28" width="76" height="56" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<text x="134" y="51" text-anchor="middle" font-size="13" font-family="Times New Roman, Times, serif">SEC</text>
+<text x="134" y="69" text-anchor="middle" font-size="11" font-family="Times New Roman, Times, serif">Slot 1</text>
+
+<rect x="172" y="28" width="76" height="56" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<text x="210" y="51" text-anchor="middle" font-size="13" font-family="Times New Roman, Times, serif">SUB</text>
+<text x="210" y="69" text-anchor="middle" font-size="11" font-family="Times New Roman, Times, serif">Slot 2</text>
+
+<rect x="248" y="28" width="96" height="56" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<text x="296" y="51" text-anchor="middle" font-size="13" font-family="Times New Roman, Times, serif">DAYFLAGS</text>
+<text x="296" y="69" text-anchor="middle" font-size="11" font-family="Times New Roman, Times, serif">Slot 3</text>
+
+<rect x="344" y="28" width="90" height="56" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<text x="389" y="51" text-anchor="middle" font-size="13" font-family="Times New Roman, Times, serif">TICK_LO</text>
+<text x="389" y="69" text-anchor="middle" font-size="11" font-family="Times New Roman, Times, serif">Slot 4</text>
+
+<rect x="434" y="28" width="90" height="56" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<text x="479" y="51" text-anchor="middle" font-size="13" font-family="Times New Roman, Times, serif">TICK_HI</text>
+<text x="479" y="69" text-anchor="middle" font-size="11" font-family="Times New Roman, Times, serif">Slot 5</text>
+
+<rect x="524" y="28" width="84" height="56" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<text x="566" y="51" text-anchor="middle" font-size="13" font-family="Times New Roman, Times, serif">STATUS</text>
+<text x="566" y="69" text-anchor="middle" font-size="11" font-family="Times New Roman, Times, serif">Slot 6</text>
+
+<rect x="608" y="28" width="96" height="56" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<text x="656" y="51" text-anchor="middle" font-size="13" font-family="Times New Roman, Times, serif">ARM_LEAP</text>
+<text x="656" y="69" text-anchor="middle" font-size="11" font-family="Times New Roman, Times, serif">Slot 7</text>
+
+<rect x="704" y="28" width="76" height="56" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<text x="742" y="51" text-anchor="middle" font-size="13" font-family="Times New Roman, Times, serif">CAL</text>
+<text x="742" y="69" text-anchor="middle" font-size="11" font-family="Times New Roman, Times, serif">Slot 8</text>
+
+<path d="M20 92 L20 100 L344 100 L344 92" fill="none" stroke="#000" stroke-width="1"/>
+<text x="182" y="118" text-anchor="middle" font-size="12" font-family="Times New Roman, Times, serif">Calendar Group (latched on SUB read)</text>
+
+<path d="M344 92 L344 100 L524 100 L524 92" fill="none" stroke="#000" stroke-width="1"/>
+<text x="434" y="118" text-anchor="middle" font-size="12" font-family="Times New Roman, Times, serif">Monotonic Timer</text>
+
+<path d="M524 92 L524 100 L780 100 L780 92" fill="none" stroke="#000" stroke-width="1"/>
+<text x="652" y="118" text-anchor="middle" font-size="12" font-family="Times New Roman, Times, serif">Control &amp; TRUÞ Gate</text>
+</svg>

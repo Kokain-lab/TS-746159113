@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="175" viewBox="0 0 800 175">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="arr2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M 0 1 L 10 5 L 0 9 z" fill="#000"/>
+</marker>
+</defs>
+<rect x="30" y="25" width="230" height="50" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<text x="145" y="47" text-anchor="middle" font-size="14" font-family="Times New Roman, Times, serif">Live Counters</text>
+<text x="145" y="64" text-anchor="middle" font-size="12" font-family="Times New Roman, Times, serif">JDN, SEC, SUB, DAYFLAGS</text>
+
+<line x1="260" y1="50" x2="365" y2="50" stroke="#000" stroke-width="1" marker-end="url(#arr2)"/>
+<text x="312" y="42" text-anchor="middle" font-size="11" font-family="Times New Roman, Times, serif">on SUB read</text>
+
+<rect x="365" y="25" width="215" height="50" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<text x="472" y="47" text-anchor="middle" font-size="14" font-family="Times New Roman, Times, serif">Shadow Buffer</text>
+<text x="472" y="64" text-anchor="middle" font-size="12" font-family="Times New Roman, Times, serif">frozen snapshot</text>
+
+<line x1="580" y1="50" x2="660" y2="50" stroke="#000" stroke-width="1" marker-end="url(#arr2)"/>
+
+<rect x="660" y="25" width="110" height="50" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<text x="715" y="47" text-anchor="middle" font-size="14" font-family="Times New Roman, Times, serif">Bus Read</text>
+<text x="715" y="64" text-anchor="middle" font-size="12" font-family="Times New Roman, Times, serif">JDN, SEC, …</text>
+
+<rect x="30" y="108" width="230" height="44" fill="#ffffff" stroke="#000" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="145" y="135" text-anchor="middle" font-size="12" font-family="Times New Roman, Times, serif">Live ticks continue uninterrupted</text>
+<line x1="145" y1="108" x2="145" y2="75" stroke="#000" stroke-width="1" marker-end="url(#arr2)"/>
+
+<text x="530" y="135" text-anchor="middle" font-size="12" font-family="Times New Roman, Times, serif">Snapshot stays unchanged until next SUB read</text>
+<line x1="472" y1="118" x2="472" y2="75" stroke="#000" stroke-width="1" stroke-dasharray="3,3"/>
+</svg>
